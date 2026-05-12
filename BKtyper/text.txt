@@ -1,0 +1,22 @@
+                                           
+                                                                 HELLO THERE USER!
+                                                                                   
+                                                                This is a .txt file.
+                                                             You can write text in here...
+                                                       There really is nothing else you can do.
+                                                           It is mainly used for information
+                                                             like READMEs or documentations.
+                                                                 
+                                                        In this case, this txt file is being used
+                                                   as a template for the 'boykisser_finder.sh' script.
+
+									TABTEST
+                                                                 Back\slash between
+                                                                 \Backslash before
+                                                                  Backslash after\  
+                             
+                                                    ================================================
+                                                     We are now slowly reaching the end of this file
+                                                           so goodbye and see you later!
+                                                    ================================================
+
