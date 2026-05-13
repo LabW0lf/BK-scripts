@@ -49,6 +49,7 @@ function explainGame(
 	echo
 	# game explanation
 	$TYPE "Welcome to Boykisser Roullette! :3 :3 :3"
+	echo -ne "\n"
 	sleep 2
 	$TYPE "rules are simple:"
 	echo -ne "\n"
@@ -132,15 +133,16 @@ function playerEntry(
 	rict
 	sleep 2
 
-	# random comment text to implement!!
+	# random comments text to implement!!
 	
 	printf "$ORANGE""DEALER: "$WHITE""
 	$TYPE "Your name's $player_name huh?"
        	sleep 1
+	printf "\n$ORANGE""DEALER: "$WHITE""
 	$TYPE "interesting..."
 	sleep 2
 	printf "\n$ORANGE""DEALER: "$WHITE""
-	typein "Alright then, let's begin.."
+	$TYPE "Alright then, let's begin.."
 	sleep 2
 )
 
@@ -220,10 +222,15 @@ function round1 (
 	lives=$(random01 2 6)
 	girls=$(random01 1 3)
 	boys=$(random01 1 3)
+	
+	playerEntry
 
-	echo "lives: $lives"
-	echo "girls: $girls"
-	echo "boys: $boys"	
+	clear
+
+	echo "Your name is $player_name" 
+
+
+		
 )
 
 
